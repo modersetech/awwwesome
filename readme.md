@@ -126,6 +126,11 @@ Learn React, Redux, Node.js, MongoDB, GraphQL and TypeScript in one go! This cou
 Tutorials, Free Online Tutorials, Javatpoint provides tutorials and interview questions of all technology like java tutorial, android, java frameworks, javascript, ajax, core java, sql, python, php, c language etc. for beginners and professionals.
 **⩥ 🔗 [Javatpoint](https://www.javatpoint.com/)
 
+### 🔹 The Concise TypeScript Book
+A free and open-source TypeScript book covering fundamentals through advanced concepts, including TypeScript 7.
+
+**⩥ 🔗 [The Concise TypeScript Book](https://github.com/gibbok/typescript-book)**
+
 
 ## ☣ Learn Hacking
 
