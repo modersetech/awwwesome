@@ -24,6 +24,7 @@ As you learn, keep this list handy.
 - [📔 Docs](#-docs)
 - [💫 Animation Libraries](#-animation-libraries)
 - [📊 Charts / Data Visualization](#-charts--data-visualization)
+- [JSON tools](#json-tools)
 - [⚙ Chrome Extensions](#-chrome-extensions)
 - [⚡ Website Optimization Tools](#-website-optimization-tools)
 - [🏟 Code Playground](#-code-playground)
@@ -727,6 +728,13 @@ Three.js is a cross-browser JavaScript library and application programming inter
 **⩥ 🔗 [https://threejs.org/](https://threejs.org/)**
 
 
+
+## JSON tools
+
+### 🔹 BestJSON
+Free browser tools to format, validate, repair and compare JSON. Tool input is processed locally and no account is required.
+
+**⩥ 🔗 [BestJSON](https://bestjson.com/)**
 
 ## ⚙ Chrome Extensions:
 
